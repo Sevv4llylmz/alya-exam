@@ -1,0 +1,846 @@
+[
+ {
+  "voice": "tr",
+  "text": "Bu dört soru birbirine benziyor ama hepsi başka bir şey soruyor."
+ },
+ {
+  "voice": "en",
+  "text": "Is it an apple?"
+ },
+ {
+  "voice": "tr",
+  "text": "Bu bir elma mı? Ne olduğunu soruyorum."
+ },
+ {
+  "voice": "en",
+  "text": "Do you like apples?"
+ },
+ {
+  "voice": "tr",
+  "text": "Elma sever misin? Sevip sevmediğini soruyorum."
+ },
+ {
+  "voice": "en",
+  "text": "Have you got an apple?"
+ },
+ {
+  "voice": "tr",
+  "text": "Elman var mı? Sende olup olmadığını soruyorum."
+ },
+ {
+  "voice": "en",
+  "text": "What's your favourite fruit?"
+ },
+ {
+  "voice": "tr",
+  "text": "En sevdiğin meyve ne? En çok sevdiğin tek meyveyi soruyorum."
+ },
+ {
+  "voice": "en",
+  "text": "Is it a banana?"
+ },
+ {
+  "voice": "tr",
+  "text": "Bu bir muz mu? Burada resme bakıyorum ve ne olduğunu soruyorum."
+ },
+ {
+  "voice": "tr",
+  "text": "Sorunun ilk kelimesine bak"
+ },
+ {
+  "voice": "en",
+  "text": "Is"
+ },
+ {
+  "voice": "tr",
+  "text": "Cevapta da aynı kelime var."
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, it is."
+ },
+ {
+  "voice": "tr",
+  "text": "Evet, öyle. Peki resim değişirse?"
+ },
+ {
+  "voice": "alya",
+  "text": "No, it isn't."
+ },
+ {
+  "voice": "tr",
+  "text": "Hayır, değil."
+ },
+ {
+  "voice": "en",
+  "text": "isn't"
+ },
+ {
+  "voice": "tr",
+  "text": "demek"
+ },
+ {
+  "voice": "en",
+  "text": "is not"
+ },
+ {
+  "voice": "tr",
+  "text": "demek."
+ },
+ {
+  "voice": "en",
+  "text": "Do you like bananas?"
+ },
+ {
+  "voice": "tr",
+  "text": "Muz sever misin? Sadece sevip sevmediğini soruyorum."
+ },
+ {
+  "voice": "tr",
+  "text": "Soru"
+ },
+ {
+  "voice": "en",
+  "text": "Do"
+ },
+ {
+  "voice": "tr",
+  "text": "ile başladı. Cevapta da"
+ },
+ {
+  "voice": "en",
+  "text": "do"
+ },
+ {
+  "voice": "tr",
+  "text": "var."
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, I do."
+ },
+ {
+  "voice": "tr",
+  "text": "Evet, severim. Peki sevmiyorsam?"
+ },
+ {
+  "voice": "alya",
+  "text": "No, I don't."
+ },
+ {
+  "voice": "tr",
+  "text": "Hayır, sevmem."
+ },
+ {
+  "voice": "en",
+  "text": "don't"
+ },
+ {
+  "voice": "en",
+  "text": "do not"
+ },
+ {
+  "voice": "tr",
+  "text": "Elman var mı? Eline, çantana bakıyorum. Sende var mı, yok mu?"
+ },
+ {
+  "voice": "en",
+  "text": "Have"
+ },
+ {
+  "voice": "en",
+  "text": "have"
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, I have."
+ },
+ {
+  "voice": "tr",
+  "text": "Evet, var. Peki yoksa?"
+ },
+ {
+  "voice": "alya",
+  "text": "No, I haven't."
+ },
+ {
+  "voice": "tr",
+  "text": "Hayır, yok."
+ },
+ {
+  "voice": "en",
+  "text": "haven't"
+ },
+ {
+  "voice": "en",
+  "text": "have not"
+ },
+ {
+  "voice": "tr",
+  "text": "En sevdiğin meyve ne? Bir sürü meyve var. Ben en çok sevdiğini soruyorum."
+ },
+ {
+  "voice": "tr",
+  "text": "Anahtar kelime"
+ },
+ {
+  "voice": "en",
+  "text": "favourite"
+ },
+ {
+  "voice": "tr",
+  "text": "Yani en sevdiğim. Taç sadece bir tanesine takılır."
+ },
+ {
+  "voice": "alya",
+  "text": "My favourite fruit is peaches."
+ },
+ {
+  "voice": "tr",
+  "text": "En sevdiğim meyve şeftali."
+ },
+ {
+  "voice": "en",
+  "text": "favourite fruit"
+ },
+ {
+  "voice": "tr",
+  "text": "cevapta da aynen duruyor."
+ },
+ {
+  "voice": "tr",
+  "text": "Bu soruya"
+ },
+ {
+  "voice": "en",
+  "text": "yes"
+ },
+ {
+  "voice": "tr",
+  "text": "ya da"
+ },
+ {
+  "voice": "en",
+  "text": "no"
+ },
+ {
+  "voice": "tr",
+  "text": "denmez. Çünkü ben senden bir isim bekliyorum."
+ },
+ {
+  "voice": "tr",
+  "text": "Bu ikisi karışmasın! Büyüteçle"
+ },
+ {
+  "voice": "tr",
+  "text": "kelimesini arayalım."
+ },
+ {
+  "voice": "en",
+  "text": "Do you like peaches?"
+ },
+ {
+  "voice": "tr",
+  "text": "Burada"
+ },
+ {
+  "voice": "tr",
+  "text": "yok. O zaman en sevdiğini sormuyorum. Sadece şeftali sever misin, diyorum."
+ },
+ {
+  "voice": "tr",
+  "text": "İşte burada"
+ },
+ {
+  "voice": "tr",
+  "text": "var! Şimdi en sevdiğin meyveyi soruyorum."
+ },
+ {
+  "voice": "alya",
+  "text": "I like apples."
+ },
+ {
+  "voice": "alya",
+  "text": "I like bananas."
+ },
+ {
+  "voice": "alya",
+  "text": "I like pears."
+ },
+ {
+  "voice": "tr",
+  "text": "Elma severim, muz severim, armut severim. Bir sürü şeyi sevebilirim. Hepsine kalp!"
+ },
+ {
+  "voice": "tr",
+  "text": "Ama en sevdiğim bir tane: şeftali. Taç onun!"
+ },
+ {
+  "voice": "tr",
+  "text": "Muz severim. Bu benim kalbimde."
+ },
+ {
+  "voice": "en",
+  "text": "Have you got a banana?"
+ },
+ {
+  "voice": "tr",
+  "text": "Ama şu an bende muz yok. Ellerim boş! Yani bir şeyi sevebilirsin ama o sende olmayabilir."
+ },
+ {
+  "voice": "tr",
+  "text": "Ben sana sorarken"
+ },
+ {
+  "voice": "en",
+  "text": "you"
+ },
+ {
+  "voice": "tr",
+  "text": "derim, yani sen. Sen cevap verirken"
+ },
+ {
+  "voice": "en",
+  "text": "I"
+ },
+ {
+  "voice": "tr",
+  "text": "dersin, yani ben."
+ },
+ {
+  "voice": "en",
+  "text": "Do you like milk?"
+ },
+ {
+  "voice": "en",
+  "text": "your"
+ },
+ {
+  "voice": "tr",
+  "text": "senin demek. Cevapta"
+ },
+ {
+  "voice": "en",
+  "text": "my"
+ },
+ {
+  "voice": "tr",
+  "text": "olur, yani benim."
+ },
+ {
+  "voice": "en",
+  "text": "What's your favourite colour?"
+ },
+ {
+  "voice": "alya",
+  "text": "My favourite colour is lilac."
+ },
+ {
+  "voice": "tr",
+  "text": "kelimesinin kardeşleri de var"
+ },
+ {
+  "voice": "en",
+  "text": "am"
+ },
+ {
+  "voice": "tr",
+  "text": "ve"
+ },
+ {
+  "voice": "en",
+  "text": "are"
+ },
+ {
+  "voice": "tr",
+  "text": "Birinin nasıl olduğunu sorarken kullanırız."
+ },
+ {
+  "voice": "en",
+  "text": "Are you hungry?"
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, I am."
+ },
+ {
+  "voice": "tr",
+  "text": "Aç mısın? Evet, açım. Dikkat!"
+ },
+ {
+  "voice": "en",
+  "text": "Are you"
+ },
+ {
+  "voice": "tr",
+  "text": "diye sorulur"
+ },
+ {
+  "voice": "en",
+  "text": "I am"
+ },
+ {
+  "voice": "tr",
+  "text": "diye cevap verilir."
+ },
+ {
+  "voice": "en",
+  "text": "Is she sad?"
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, she is."
+ },
+ {
+  "voice": "en",
+  "text": "Are they happy?"
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, they are."
+ },
+ {
+  "voice": "tr",
+  "text": "Elman var mı? Burada sadece soruyorum."
+ },
+ {
+  "voice": "alya",
+  "text": "Can I have an apple, please?"
+ },
+ {
+  "voice": "tr",
+  "text": "Bir elma alabilir miyim? Burada istiyorum."
+ },
+ {
+  "voice": "en",
+  "text": "Can I have"
+ },
+ {
+  "voice": "en",
+  "text": "please"
+ },
+ {
+  "voice": "tr",
+  "text": "istemek içindir."
+ },
+ {
+  "voice": "en",
+  "text": "Here you are."
+ },
+ {
+  "voice": "tr",
+  "text": "Buyur, al. Bir şeyi verirken böyle deriz."
+ },
+ {
+  "voice": "alya",
+  "text": "Thank you!"
+ },
+ {
+  "voice": "tr",
+  "text": "Bu kelimelerle başlayan sorulara"
+ },
+ {
+  "voice": "tr",
+  "text": "denmez. Bir bilgi söylenir."
+ },
+ {
+  "voice": "en",
+  "text": "What?"
+ },
+ {
+  "voice": "tr",
+  "text": "Ne?"
+ },
+ {
+  "voice": "en",
+  "text": "It's a kite."
+ },
+ {
+  "voice": "tr",
+  "text": "Bu bir uçurtma."
+ },
+ {
+  "voice": "en",
+  "text": "Who?"
+ },
+ {
+  "voice": "tr",
+  "text": "Kim?"
+ },
+ {
+  "voice": "en",
+  "text": "It's my grandma."
+ },
+ {
+  "voice": "tr",
+  "text": "Bu benim anneannem."
+ },
+ {
+  "voice": "en",
+  "text": "Where?"
+ },
+ {
+  "voice": "tr",
+  "text": "Nerede?"
+ },
+ {
+  "voice": "en",
+  "text": "It's in the box."
+ },
+ {
+  "voice": "tr",
+  "text": "Kutunun içinde."
+ },
+ {
+  "voice": "en",
+  "text": "When?"
+ },
+ {
+  "voice": "tr",
+  "text": "Ne zaman?"
+ },
+ {
+  "voice": "en",
+  "text": "On Saturdays."
+ },
+ {
+  "voice": "tr",
+  "text": "Cumartesileri."
+ },
+ {
+  "voice": "en",
+  "text": "Whose?"
+ },
+ {
+  "voice": "tr",
+  "text": "Kimin?"
+ },
+ {
+  "voice": "en",
+  "text": "It's mine."
+ },
+ {
+  "voice": "tr",
+  "text": "Benim."
+ },
+ {
+  "voice": "en",
+  "text": "How many?"
+ },
+ {
+  "voice": "tr",
+  "text": "Kaç tane?"
+ },
+ {
+  "voice": "en",
+  "text": "Three."
+ },
+ {
+  "voice": "tr",
+  "text": "Üç."
+ },
+ {
+  "voice": "tr",
+  "text": "İşte özet tablomuz. Bir satıra dokun, soruyu ve cevaplarını dinle. Hazırsan sınava geçebilirsin!"
+ },
+ {
+  "voice": "en",
+  "text": "Is it a cat?"
+ },
+ {
+  "voice": "en",
+  "text": "Have you got a kite?"
+ },
+ {
+  "voice": "en",
+  "text": "What's your favourite food?"
+ },
+ {
+  "voice": "alya",
+  "text": "My favourite food is pizza."
+ },
+ {
+  "voice": "en",
+  "text": "What's this?"
+ },
+ {
+  "voice": "alya",
+  "text": "It's a ruler."
+ },
+ {
+  "voice": "en",
+  "text": "How does Alya feel?"
+ },
+ {
+  "voice": "alya",
+  "text": "She's sad."
+ },
+ {
+  "voice": "alya",
+  "text": "It's an elephant."
+ },
+ {
+  "voice": "en",
+  "text": "Do you like mushrooms?"
+ },
+ {
+  "voice": "en",
+  "text": "twelve"
+ },
+ {
+  "voice": "en",
+  "text": "Where is the cat?"
+ },
+ {
+  "voice": "alya",
+  "text": "It's on the table."
+ },
+ {
+  "voice": "alya",
+  "text": "My favourite fruit is pears."
+ },
+ {
+  "voice": "en",
+  "text": "What shape is it?"
+ },
+ {
+  "voice": "alya",
+  "text": "It's a triangle."
+ },
+ {
+  "voice": "alya",
+  "text": "Sit down, please."
+ },
+ {
+  "voice": "en",
+  "text": "Is it a fruit or a vegetable?"
+ },
+ {
+  "voice": "alya",
+  "text": "It's a vegetable."
+ },
+ {
+  "voice": "en",
+  "text": "Who's this?"
+ },
+ {
+  "voice": "alya",
+  "text": "It's my grandma."
+ },
+ {
+  "voice": "en",
+  "text": "What colour is the ball?"
+ },
+ {
+  "voice": "alya",
+  "text": "It's orange."
+ },
+ {
+  "voice": "alya",
+  "text": "Wednesday"
+ },
+ {
+  "voice": "alya",
+  "text": "go swimming"
+ },
+ {
+  "voice": "en",
+  "text": "What are these?"
+ },
+ {
+  "voice": "alya",
+  "text": "They're carrots."
+ },
+ {
+  "voice": "alya",
+  "text": "Thank you very much!"
+ },
+ {
+  "voice": "alya",
+  "text": "Is it a duck? Yes, it is."
+ },
+ {
+  "voice": "alya",
+  "text": "Do you like carrots? Yes, I do."
+ },
+ {
+  "voice": "alya",
+  "text": "Where is the cat? It's under the table."
+ },
+ {
+  "voice": "en",
+  "text": "Have you got a ball?"
+ },
+ {
+  "voice": "en",
+  "text": "Where do onions grow?"
+ },
+ {
+  "voice": "alya",
+  "text": "In the ground."
+ },
+ {
+  "voice": "alya",
+  "text": "Have you got a brother? No, I haven't."
+ },
+ {
+  "voice": "alya",
+  "text": "They are happy."
+ },
+ {
+  "voice": "alya",
+  "text": "favourite"
+ },
+ {
+  "voice": "alya",
+  "text": "Mia has got an apple."
+ },
+ {
+  "voice": "alya",
+  "text": "My favourite day is Saturday."
+ },
+ {
+  "voice": "en",
+  "text": "Whose bag is this?"
+ },
+ {
+  "voice": "alya",
+  "text": "It's mine."
+ },
+ {
+  "voice": "alya",
+  "text": "Can I have three apples, please?"
+ },
+ {
+  "voice": "en",
+  "text": "When do you play football?"
+ },
+ {
+  "voice": "alya",
+  "text": "On Saturdays."
+ },
+ {
+  "voice": "alya",
+  "text": "These are potatoes."
+ },
+ {
+  "voice": "alya",
+  "text": "Are you OK?"
+ },
+ {
+  "voice": "alya",
+  "text": "Have you got a kite? Yes, I have."
+ },
+ {
+  "voice": "alya",
+  "text": "I'm angry."
+ },
+ {
+  "voice": "en",
+  "text": "No, I don't."
+ },
+ {
+  "voice": "alya",
+  "text": "Do you like peas?"
+ },
+ {
+  "voice": "en",
+  "text": "Yes, I have."
+ },
+ {
+  "voice": "alya",
+  "text": "Have you got a tablet?"
+ },
+ {
+  "voice": "en",
+  "text": "My favourite food is pizza."
+ },
+ {
+  "voice": "alya",
+  "text": "What's your favourite food?"
+ },
+ {
+  "voice": "en",
+  "text": "No, it isn't."
+ },
+ {
+  "voice": "alya",
+  "text": "Is it a lizard?"
+ },
+ {
+  "voice": "en",
+  "text": "What's Mia's favourite fruit?"
+ },
+ {
+  "voice": "alya",
+  "text": "Peaches."
+ },
+ {
+  "voice": "en",
+  "text": "What has Mia got today?"
+ },
+ {
+  "voice": "alya",
+  "text": "A banana."
+ },
+ {
+  "voice": "en",
+  "text": "What has Leo got?"
+ },
+ {
+  "voice": "alya",
+  "text": "He's got a sandwich."
+ },
+ {
+  "voice": "en",
+  "text": "Have we got any milk?"
+ },
+ {
+  "voice": "alya",
+  "text": "No, we haven't."
+ },
+ {
+  "voice": "alya",
+  "text": "I go swimming on Mondays."
+ },
+ {
+  "voice": "alya",
+  "text": "What's your favourite animal?"
+ },
+ {
+  "voice": "alya",
+  "text": "This is Leo's pizza. It's his."
+ },
+ {
+  "voice": "alya",
+  "text": "Thursday"
+ },
+ {
+  "voice": "alya",
+  "text": "How old are you? I'm seven."
+ },
+ {
+  "voice": "alya",
+  "text": "Can you say it again, please?"
+ },
+ {
+  "voice": "alya",
+  "text": "I haven't got a banana."
+ },
+ {
+  "voice": "alya",
+  "text": "Do you like football? Yes, I do. But my favourite sport is tennis."
+ },
+ {
+  "voice": "tr",
+  "text": "Merhaba Alya! Önce küçük bir tekrar yapalım, sonra deneme sınavına geçelim."
+ },
+ {
+  "voice": "tr",
+  "text": "Altmış soru var. Acele etme. Bilmediğini boş bırakıp sonra dönebilirsin. Bol şans!"
+ },
+ {
+  "voice": "tr",
+  "text": "Sınav bitti! Emeğine sağlık, Alya!"
+ }
+]
